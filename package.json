@@ -1,0 +1,18 @@
+{
+  "name": "zeroseven-markets",
+  "version": "0.2.0",
+  "private": true,
+  "description": "ZeroSevenMarkets: FSC Mauritius regulated FX/CFD broker (BRD v0.2 implementation)",
+  "main": "src/server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "seed": "node scripts/seed.js",
+    "start": "node src/server.js",
+    "demo": "node scripts/demo.js",
+    "totp": "node scripts/totp.js",
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.js\"",
+    "smoke": "node scripts/smoke.js",
+    "test:rules": "node --test --test-concurrency=1 test/critical-rules.test.js"
+  },
+  "license": "UNLICENSED"
+}
